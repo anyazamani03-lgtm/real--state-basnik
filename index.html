@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Besnik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/output.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+
+<body>
+   <header class=" sticky top-0 z-50 w-full bg-[#E6F0FF]">
+      <div class="max-w-[1170px] mx-auto px-5 lg:px-0">
+        <nav class="h-[90px] flex items-center justify-between">
+          <a href="#home" class="flex items-center">
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/logo.svg"
+            alt="Besnik Logo" class="w-[110px] h-auto object-contain">
+          </a>
+
+          <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-[#4F5361]">
+              <li>
+                <a href="#" class="font-semibold hover:underline">Home</a>
+              </li>
+              <li>
+                <a href="#" class="font-semibold hover:underline">Services</a>
+              </li>
+              <li>
+                <a href="#" class="font-semibold hover:underline">Features</a>
+              </li>
+              <li>
+                <a href="#" class="font-semibold hover:underline">Resources</a>
+              </li>
+              <li>
+                <a href="#" class="font-semibold hover:underline">Contact</a>
+              </li>
+           </ul>
+
+          <div class="hidden lg:flex items-center gap-8">
+            <a href="#" class="text-sm font-medium text-[#0F1B4C]">Sign in</a>
+            <a href="#" class="border border-[#0F1B4C] rounded-xl px-5 py-3 text-sm font-medium text-white bg-[#0F1B4C]">Sign up</a>
+          </div>
+
+          <button id="menu-btn" class="lg:hidden text-[#0F1B4C] text-3xl" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden pb-6">
+          <ul class="flex flex-col gap-5 text-sm font-medium text-[#4F5361]">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+
+          <div class="flex items-center gap-6 mt-6">
+            <a href="#" class="text-sm text-[#0F1B4C]">Sign in</a>
+            <a href="#" class="border border-[#0F1B4C] rounded-xl px-5 py-3 text-sm text-[#0F1B4C]">Sign up</a>
+          </div>
+        </div>
+      </div>
+   </header>
+
+   <main>
+      <!--معرفی-->
+      <section class="bg-[#E6F0FF] overflow-hidden">
+        <div class="max-w-[1170px] mx-auto px-5">
+          <div class="flex flex-col lg:flex-row items-center justify-between pt-12 lg:pt-0">
+            <div class="w-full lg:w-1/2 text-center lg:text-left py-10 lg:py-20">
+              <p class="text-[#687690] text-sm sm:text-base font-medium mb-4">Welcome to Besnik Agency</p>
+              <h1 class="text-[#0F1B4C] text-4xl sm:text-5xl lg:text-[54px] font-bold leading-tight mb-6">
+              Discover a place you'll love to live.</h1>
+              <p class="text-[#687690] text-sm sm:text-base leading-7 max-w-[500px] mx-auto lg:mx-0 mb-10">
+              Get the best real estate deals first, before they hit the mass market! HOT FORECLOSURE DEALS with one simple search.</p>
+              <a href="#" class="inline-block bg-[#0F1B4C] text-white text-sm font-medium px-8 py-4 rounded-xl">More About Us</a>
+            </div>
+
+            <div class="w-full lg:w-1/2 flex justify-center lg:justify-end items-end">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/house%20illustration.svg" 
+              alt="Besnik Real Estate House Illustration" class="w-full max-w-[580px] h-auto object-contain">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--اعتبار و امتیاز-->
+      <section class="bg-white py-12 lg:py-16">
+        <div class="max-w-[1170px] mx-auto px-5">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-10">
+            <div class="flex flex-col items-center md:items-start gap-5">
+              <img src="https://dangtruong-dut.github.io/Real-Estate-Landing-Page/assets/image/logo.svg" 
+              alt="Besnik Logo" class="w-[110px] h-auto">
+              <p class="text-[#7D8589] text-sm">More than 45,000+ companies trust besnik</p>
+            </div>
+
+            <div class="flex flex-col items-center md:items-end gap-4">
+              <div class="flex items-center gap-1">
+                <img src="https://dangtruong-dut.github.io/Real-Estate-Landing-Page/assets/image/Star.svg" 
+                alt="Star" class="w-[110px] sm:w-[130px] md:w-[150px] h-auto object-contain">
+              </div>
+              <p class="text-[#7D8589] text-sm">5 Star Ratings (2k+ Review)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--شرکا-->
+      <section class="bg-white py-12 lg:py-16">
+        <div class="max-w-[1170px] mx-auto px-5">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 items-center justify-items-center gap-10 lg:gap-12">
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/meUdies.svg" 
+            alt="MeUdies" class="max-w-[130px] w-full h-10 object-contain">
+
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/slack.svg" 
+            alt="Slack" class="max-w-[130px] w-full h-10 object-contain">
+
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/amazon.svg" 
+            alt="Amazon" class="max-w-[130px] w-full h-10 object-contain">
+
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/commerce.svg" 
+            alt="Commerce" class="max-w-[130px] w-full h-10 object-contain">
+
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/sitepoint.svg" 
+            alt="Sitepoint" class="max-w-[130px] w-full h-10 object-contain">
+          </div>
+        </div>
+      </section>
+      
+      <!--روش کار-->
+      <section id="services" class="bg-white py-20 lg:py-28">
+        <div class="max-w-[1170px] mx-auto px-5">
+          <div class="text-center max-w-[460px] mx-auto mb-16">
+            <h2 class="text-[#0F1B4C] text-3xl sm:text-4xl font-semibold mb-5">How its works?</h2>
+            <p class="text-[#7D8589] text-sm sm:text-base leading-7">
+            Everything you need to know when you're looking to buy,rent, or sell - all in one place.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-8">
+            <div class="flex flex-col items-center text-center">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/buyIcon.svg" 
+              alt="Buyer" class="w-16 h-16 object-contain mb-6">
+              <h3 class="text-[#0F1B4C] text-xl font-medium mb-4">Buyer Guides</h3>
+              <a href="#" class="flex items-center gap-3 text-[#0689FF] font-semibold text-sm hover:underline">
+                <span>How to buy</span>
+                <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/Vector.svg" 
+                alt="Arrow right" class="w-4 h-4 object-contain">
+              </a>
+            </div>
+
+            <div class="flex flex-col items-center text-center">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/renIcon.svg" 
+              alt="Renter" class="w-16 h-16 object-contain mb-6">
+              <h3 class="text-[#0F1B4C] text-xl font-medium mb-4">Renter Guides</h3>
+              <a href="#"class="flex items-center gap-3 text-[#0689FF] font-semibold text-sm hover:underline">
+                <span>How to rent</span>
+                <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/Vector.svg" 
+                alt="Arrow right" class="w-4 h-4 object-contain">
+              </a>
+            </div>
+
+            <div class="flex flex-col items-center text-center sm:col-span-2 lg:col-span-1">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/sellerIcon.svg" 
+              alt="Seller" class="w-16 h-16 object-contain mb-6">
+              <h3 class="text-[#0F1B4C] text-xl font-medium mb-4">Seller Guides</h3>
+              <a href="#" class="flex items-center gap-3 text-[#0689FF] font-semibold text-sm hover:underline">
+                <span>How to sell</span>
+                <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/Vector.svg" 
+                alt="Arrow right" class="w-4 h-4 object-contain">
+              </a>
+            </div>
+          </div>
+
+        <div class="flex justify-center mt-16">
+          <a href="#" class="bg-[#0F1B4C] text-white text-sm font-medium px-8 py-4 rounded-xl">Sell Full Guidelines</a>
+        </div>
+        </div>
+      </section>
+
+      <!--مشخصات املاک موجود-->
+      <section id="feature" class="bg-[#F5FAFE] mt-10 py-20 lg:py-28">
+        <div class="max-w-[1110px] mx-auto px-5">
+          <header>
+            <h2 class="text-[#000339] text-3xl sm:text-4xl font-semibold">Featured Properties</h2>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5 mt-4">
+              <p class="text-[#5A6473] text-sm sm:text-base leading-7">Everything you need to know when you're looking</p>
+              <a href="#" class="hidden sm:flex items-center gap-2 text-[#0689FF] text-base lg:text-lg font-semibold hover:underline">
+                View All Properties
+                <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/Vector.svg"
+                alt="Arrow right" class="w-4 h-4 object-contain">
+              </a>
+            </div>
+          </header>
+
+          <!--ملک شماره 1-->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 mt-12 lg:mt-[70px]">
+            <article class="bg-white rounded-xl overflow-hidden">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/samsung-memory-rC8K8tzdjac-unsplash.jpg"
+              alt="Nikko Apartments" class="w-full h-[227px] object-cover">
+
+              <div class="px-5 pt-5 pb-6">
+                <h3 class="text-[#000339] text-xl font-semibold leading-8">Nikko Apartments</h3>
+                <p class="text-[#A3A6AB] text-sm font-medium mt-3">8502 Preston Rd. Inglewood, Maine 98280</p>
+                <div class="flex items-center justify-between mt-6 gap-2">
+                  <div class="flex items-center gap-2">
+                    <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/beds.svg"
+                    alt="Beds"
+                    class="w-4 h-4 object-contain">
+                    <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">5 Beds</span>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/both.svg"
+                    alt="Baths" class="w-4 h-4 object-contain">
+                    <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">2 Both</span>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/sqst.svg"
+                    alt="Area" class="w-4 h-4 object-contain">
+                    <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">2000 Sqft</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!--ملک شماره 2-->
+            <article class="bg-white rounded-xl overflow-hidden">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/pawel-czerwinski-sALqc-XPwnA-unsplash.jpg"
+              alt="CouCou Homestead" class="w-full h-[227px] object-cover">
+
+              <div class="px-5 pt-5 pb-6">
+                <h3 class="text-[#000339] text-xl font-semibold leading-8">CouCou Homestead</h3>
+                <p class="text-[#A3A6AB] text-sm font-medium mt-3">8502 Preston Rd. Inglewood, Maine 98280</p>
+
+                <div class="flex items-center justify-between mt-6 gap-2">
+                  <div class="flex items-center gap-2">
+                    <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/beds.svg"
+                    alt="Beds" class="w-4 h-4 object-contain">
+                    <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">5 Beds</span>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <img
+                    src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/both.svg"
+                    alt="Baths" class="w-4 h-4 object-contain">
+                    <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">2 Both</span>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <img
+                    src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/sqst.svg"
+                    alt="Area" class="w-4 h-4 object-contain">
+                    <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">2000 Sqft</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!--ملک شماره 3-->
+            <article class="bg-white rounded-xl overflow-hidden">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/macau-photography-Q4tpKiYfUXQ-unsplash.jpg"
+              alt="Lavis 18 Residence" class="w-full h-[227px] object-cover">
+
+              <div class="px-5 pt-5 pb-6">
+                <h3 class="text-[#000339] text-xl font-semibold leading-8">Lavis 18 Residence</h3>
+                <p class="text-[#A3A6AB] text-sm font-medium mt-3">8502 Preston Rd. Inglewood, Maine 98280</p>
+              <div class="flex items-center justify-between mt-6 gap-2">
+
+              <div class="flex items-center gap-2">
+                <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/beds.svg"
+                alt="Beds" class="w-4 h-4 object-contain">
+                <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">5 Beds</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/both.svg"
+                alt="Baths" class="w-4 h-4 object-contain">
+                <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">2 Both</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/sqst.svg"
+                alt="Area" class="w-4 h-4 object-contain">
+                <span class="text-[#4D4D52] text-xs sm:text-sm font-medium">2000 Sqft</span>
+              </div>
+            </div>
+          </div>
+            </article>
+          </div>
+
+          <div class="flex justify-center mt-10 sm:hidden">
+            <a href="#" class="bg-[#0F1B4C] text-white text-sm font-medium px-8 py-4 rounded-xl">View All Properties</a>
+          </div>
+        </div>
+      </section>
+
+      <!--معرفی محله-->
+      <section class="bg-white py-20 lg:py-28">   
+        <div class="max-w-[1170px] mx-auto px-5">
+          <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-14 lg:gap-20">
+            <div class="relative w-full max-w-[500px] mx-auto">
+              <img src="https://dangtruong-dut.github.io/Real-Estate-Landing-Page/assets/image/stats.jpg"
+              alt="Neighborhood Building" class="w-full h-[400px] sm:h-[480px] object-cover rounded-xl">
+
+              <div class="absolute -top-8 -right-3 sm:-right-8 bg-white rounded-xl shadow-[0_20px_60px_rgba(0,0,0,0.08)] p-6 sm:p-8 w-[190px] sm:w-[230px]">
+                <div class="flex items-center justify-between mb-3">
+                  <h3 class="text-[#000339] text-2xl sm:text-3xl font-semibold">40,000+</h3>
+                  <img src="https://dangtruong-dut.github.io/Real-Estate-Landing-Page/assets/image/arrowtrendup.svg"
+                  alt="Growth" class="w-5 h-5 object-contain">
+                </div>
+
+                <p class="text-[#A7A7A7] text-xs sm:text-sm leading-6">By average for 2 bedroom apartments in San Francisco, CA</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col">
+              <h2 class="text-[#000339] text-3xl sm:text-4xl font-semibold leading-tight mb-6 max-w-[400px]">You’ve found a neighborhood you love.</h2>
+              <p class="text-[#5A6473] text-sm sm:text-base leading-7 mb-10">When you own a home, you’re committing to living in one location for a while. 
+              In a recent Trulia survey, we found that five out of six respondents said finding the right neighborhood is important.</p>
+
+              <!--امار فروش-->
+              <div class="grid grid-cols-3 gap-3 sm:gap-6">
+                <div>
+                  <h3 class="text-[#000339] text-2xl sm:text-3xl lg:text-4xl font-semibold mb-2">2,500</h3>
+                  <p class="text-[#7D8589] text-xs sm:text-sm leading-5">Homes For Sale</p>
+                </div>
+
+                <div>
+                  <h3 class="text-[#000339] text-2xl sm:text-3xl lg:text-4xl font-semibold mb-2">5,000+</h3>
+                  <p class="text-[#7D8589] text-xs sm:text-sm leading-5">Homes Recently Sold</p>
+                </div>
+
+                <div>
+                  <h3 class="text-[#000339] text-2xl sm:text-3xl lg:text-4xl font-semibold mb-2">170+</h3>
+                  <p class="text-[#7D8589] text-xs sm:text-sm leading-5">Price Reduced</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--سابکریبشن و اطلاعیه-->
+      <section id="contact" class="mt-16 lg:mt-24 mb-14">
+        <div class="max-w-[1110px] mx-auto px-5">
+          <div class="relative bg-[#063183] rounded-2xl min-h-[370px] flex items-center">
+            <div class="w-full lg:w-[60%] px-7 py-12 sm:px-12 lg:px-20 text-center lg:text-left relative z-10">
+              <h2 class="text-white text-3xl sm:text-4xl font-semibold leading-tight">Subscribe to our Newsletter!</h2>
+              <p class="text-white/75 text-sm sm:text-base leading-7 mt-4">Subscribe to our newsletter and stay updated.</p>
+              <a href="#" class="inline-block bg-white text-[#002366] text-sm font-medium min-w-[151px] px-8 py-4 rounded-xl mt-6">Subscribe</a>
+            </div>
+
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/newLetter.svg"
+            alt="Newsletter Illustration" class="hidden lg:block absolute right-[12%] bottom-0 h-[420px] w-auto">
+          </div>
+        </div>
+      </section> 
+    </main>
+     
+    <footer class="bg-white pt-16 pb-10">
+      <div class="max-w-[1170px] mx-auto px-5">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-10 lg:gap-16">
+          <div>
+            <h3 class="text-[#1C1C1D] text-lg font-semibold mb-8">Product</h3>
+
+            <ul class="flex flex-col gap-5 text-[#7A7A7E] text-sm">
+              <li><a href="#" class="hover:text-[#0F1B4C]">Listing</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Property</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Agents</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Blog</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-[#1C1C1D] text-lg font-semibold mb-8">Resources</h3>
+
+            <ul class="flex flex-col gap-5 text-[#7A7A7E] text-sm">
+              <li><a href="#" class="hover:text-[#0F1B4C]">Our Homes</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Member Stories</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Video</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Free trial</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-[#1C1C1D] text-lg font-semibold mb-8">Company</h3>
+
+            <ul class="flex flex-col gap-5 text-[#7A7A7E] text-sm">
+              <li><a href="#" class="hover:text-[#0F1B4C]">Patnerships</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Terms of use</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Privacy</a></li>
+              <li><a href="#" class="hover:text-[#0F1B4C]">Sitemap</a></li>
+            </ul>
+          </div>
+
+          <div>
+          <h3 class="text-[#1C1C1D] text-lg font-semibold mb-8">Get in touch</h3>
+          <p class="text-[#7A7A7E] text-sm leading-7 mb-6">You’ll find your next home, in any style you prefer.</p>
+
+          <div class="flex items-center gap-4">
+            <a href="#" aria-label="Facebook">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/facebook.svg"
+              alt="Facebook" class="w-5 h-5 object-contain">
+            </a>
+
+            <a href="#" aria-label="Twitter">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/twetter.svg"
+              alt="Twitter" class="w-5 h-5 object-contain">
+            </a>
+
+            <a href="#" aria-label="LinkedIn">
+              <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/in.svg"
+              alt="LinkedIn" class="w-5 h-5 object-contain">
+            </a>
+          </div>
+        </div>
+      </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-6 mt-16 pt-8">
+          <a href="#home">
+            <img src="https://raw.githubusercontent.com/Dangtruong-DUT/Real-Estate-Landing-Page/main/assets/image/logo.svg"
+            alt="Besnik Logo"class="w-[110px] h-auto">
+          </a>
+          <p class="text-[#C2C2C2] text-xs sm:text-sm text-center">Copyright 2020.com, All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>
